@@ -1,0 +1,109 @@
+
+/* Book Finder - Responsive Design */
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 18px 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    #hero {
+        padding: 45px 20px;
+    }
+
+    #hero h2 {
+        font-size: 30px;
+    }
+
+    #search-input {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    #category-filter {
+        width: 100%;
+    }
+
+    #contact-section {
+        margin: 15px auto;
+        padding: 25px;
+    }
+}
+
+/* Mobile Phones */
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 15px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    #hero {
+        min-height: 250px;
+        padding: 30px 15px;
+    }
+
+    #hero h2 {
+        font-size: 25px;
+    }
+
+    #hero p {
+        font-size: 14px;
+    }
+
+    #featured-books h2,
+    #explore-section h2,
+    #favourites-section h2,
+    #contact-section h2 {
+        font-size: 23px;
+    }
+
+    #book-container,
+    #favourites-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .book-card {
+        padding: 12px;
+    }
+
+    .book-cover {
+        width: 100px;
+        height: 145px;
+    }
+
+    #contact-section {
+        padding: 20px;
+    }
+}

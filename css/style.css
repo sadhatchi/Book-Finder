@@ -1,0 +1,356 @@
+
+/* Book Finder - Light Brown and Cream Theme */
+
+:root {
+    --cream: #F7F0E5;
+    --light-brown: #D8BFA3;
+    --soft-mocha: #A98262;
+    --ivory: #FFFDF8;
+    --muted-brown: #8B6B50;
+    --text-brown: #4B382B;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text-brown);
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--light-brown);
+    padding: 20px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h1 {
+    margin: 0;
+    color: var(--text-brown);
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-brown);
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--ivory);
+}
+
+main {
+    padding: 30px 40px;
+}
+
+section {
+    background-color: var(--ivory);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+h2 {
+    color: var(--muted-brown);
+}
+
+input, select, textarea {
+    padding: 12px;
+    border: 1px solid var(--light-brown);
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    background-color: var(--soft-mocha);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--muted-brown);
+}
+
+footer {
+    background-color: var(--light-brown);
+    color: var(--text-brown);
+    text-align: center;
+    padding: 15px;
+}
+
+/* Home Page Design */
+
+#hero {
+    background: linear-gradient(120deg, #E9D6BF, #F7F0E5);
+    padding: 65px 45px;
+    text-align: center;
+    border-radius: 16px;
+}
+
+#hero h2 {
+    font-size: 38px;
+    color: #6F4E37;
+    margin-bottom: 12px;
+}
+
+#hero p {
+    font-size: 17px;
+    color: #6B5544;
+    margin-bottom: 25px;
+}
+
+#hero a {
+    display: inline-block;
+    background-color: #A98262;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#hero a:hover {
+    background-color: #8B6B50;
+}
+
+#featured-books {
+    margin-top: 30px;
+}
+
+#featured-books h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+#book-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+/* Home Page Typography */
+
+.hero-label {
+    color: #8B6B50;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+#hero {
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+#hero h2 {
+    line-height: 1.2;
+    margin-top: 10px;
+}
+
+#featured-books > p:not(.hero-label) {
+    color: #806A57;
+}
+
+#featured-books {
+    padding: 35px;
+}
+
+/* Explore Page Design */
+
+#explore-section {
+    padding: 40px;
+}
+
+#explore-section h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+#explore-section > p {
+    color: #806A57;
+    margin-bottom: 25px;
+}
+
+#search-input {
+    width: 65%;
+    max-width: 500px;
+    margin-right: 12px;
+    background-color: #FFFDF8;
+}
+
+#category-filter {
+    background-color: #FFFDF8;
+    color: #4B382B;
+    cursor: pointer;
+}
+
+#search-input:focus,
+#category-filter:focus {
+    outline: 2px solid #A98262;
+    border-color: #A98262;
+}
+
+#explore-section #book-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+/* Favourites Page Design */
+
+#favourites-section {
+    min-height: 400px;
+    padding: 40px;
+}
+
+#favourites-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+#favourites-section > p {
+    color: #806A57;
+    margin-bottom: 25px;
+}
+
+#favourites-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+/* Contact Page Design */
+
+#contact-section {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 40px;
+}
+
+#contact-section h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+#contact-section > p {
+    color: #806A57;
+    margin-bottom: 25px;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#contact-form div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#contact-form label {
+    font-weight: bold;
+    color: #6F4E37;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    background-color: #FFFDF8;
+}
+
+#contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact-form small {
+    color: #B44B3E;
+}
+
+#form-success {
+    color: #527A50;
+    font-weight: bold;
+}
+
+
+/* Reusable Book Card Design */
+
+.book-card {
+    background-color: #FFFDF8;
+    border: 1px solid #E5D5C2;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(75, 56, 43, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(75, 56, 43, 0.15);
+}
+
+.book-cover {
+    width: 130px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.book-card h3 {
+    color: #6F4E37;
+    font-size: 17px;
+    margin: 10px 0;
+}
+
+.book-card p {
+    color: #806A57;
+    font-size: 14px;
+}
+
+.favorite-btn {
+    background-color: #D8BFA3;
+    color: #4B382B;
+    padding: 9px 15px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.favorite-btn:hover {
+    background-color: #A98262;
+    color: white;
+}
