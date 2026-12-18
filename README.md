@@ -113,6 +113,21 @@ The Fetch API is used to retrieve book information from Open Library.
 
 https://github.com/sadhatchi/Book-Finder
 
+## Day 17 – API State Handling
+
+The application handles different API states:
+
+- Loading: Displays a loading message while fetching books.
+- Success: Displays the retrieved book cards.
+- Empty: Displays a message when no books are found.
+- Error: Displays an error message when the API request fails.
+
+### Testing Screenshots
+
+- API Success: `screenshots/day17-success.png`
+- Empty State: `screenshots/day17-empty.png`
+- Error State: `screenshots/day17-error.png`
+
 ## Author
 
 Student Project – HackGeniX Day 15 & Day 16
