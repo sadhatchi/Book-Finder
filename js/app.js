@@ -213,24 +213,41 @@ async function loadBooks(searchTerm, titleSearch = false) {
 
     const requestNumber = ++latestRequest;
 
-    bookContainer.innerHTML = "<p>Loading books...</p>";
+    // Loading state
+    bookContainer.textContent = "Loading books...";
 
-    const books = await fetchBooks(searchTerm, titleSearch);
+    try {
 
-    // Ignore older API responses
-    if (requestNumber !== latestRequest) return;
+        const books = await fetchBooks(searchTerm, titleSearch);
 
-    let filteredBooks = books;
+        // Ignore older API responses
+        if (requestNumber !== latestRequest) return;
 
-    // Apply prefix search
-    if (titleSearch) {
-        filteredBooks = books.filter(book =>
-            book.title &&
-            book.title.toLowerCase().startsWith(searchTerm.toLowerCase())
-        );
+        let filteredBooks = books;
+
+        // Apply prefix search
+        if (titleSearch) {
+            filteredBooks = books.filter(book =>
+                book.title &&
+                book.title.toLowerCase().startsWith(searchTerm.toLowerCase())
+            );
+        }
+
+        // Display books or empty state
+        displayBooks(filteredBooks);
+
+    } catch (error) {
+
+        // Ignore older API errors
+        if (requestNumber !== latestRequest) return;
+
+        // Error state
+        bookContainer.textContent =
+            "Unable to load books. Please try again later.";
+
+        console.error("Book loading failed:", error);
+
     }
-
-    displayBooks(filteredBooks);
 }
 
 // Get category search term
