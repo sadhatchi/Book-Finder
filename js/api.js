@@ -77,10 +77,8 @@ export async function fetchBooks(searchTerm = "fiction", titleSearch = false) {
             book.language?.includes("eng")
         );
 
-    } catch (error) {
-
-        console.error("Error fetching English books:", error);
-        return [];
-
-    }
+    }catch (error) {
+    console.error("Error fetching English books:", error);
+    throw error;
+}
 }
